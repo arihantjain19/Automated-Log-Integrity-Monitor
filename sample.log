@@ -1,0 +1,25 @@
+081109 203610 148 INFO Component: System startup initiated
+081109 203611 149 INFO Auth: User admin logged in from 192.168.1.10
+081109 203612 150 INFO FileSystem: /var/log/auth.log accessed
+081109 203613 151 INFO Network: Connection established to 10.0.0.5
+081109 203614 152 INFO Component: Background job scheduler started
+081109 203615 153 INFO Auth: sudo command executed by admin
+081109 203617 154 INFO FileSystem: Config file /etc/passwd read
+081109 204500 155 INFO Auth: User root logged in from 203.0.113.42
+081109 204502 156 INFO FileSystem: /var/log/syslog modified
+081109 204503 157 INFO Network: Outbound connection to 203.0.113.42:4444
+081109 204504 158 WARN Auth: Failed login attempt for user backup
+081109 204505 159 INFO FileSystem: /etc/cron.d/malicious created
+081109 204506 160 INFO Component: Cron daemon reloaded
+081109 210000 161 INFO System: Scheduled maintenance window
+081109 210001 162 INFO System: Disk health check started
+081109 210030 163 INFO System: Disk health check completed
+081109 210031 164 INFO Auth: User admin logged back in
+081109 210032 165 INFO Component: All services resumed
+081109 210033 166 INFO Network: Normal traffic resumed
+081109 210034 167 INFO FileSystem: Audit log integrity verified
+this line has no timestamp and should be skipped gracefully
+081109 210035 168 INFO Component: Heartbeat OK
+081109 213500 169 INFO System: Nightly backup started
+081109 213502 170 INFO FileSystem: /backup/db_dump.tar.gz created
+081109 213510 171 INFO System: Nightly backup completed
